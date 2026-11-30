@@ -1,0 +1,9 @@
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    background: #f0f5ff;
+    color: #183153;
+    }
+    main { max-width: 760px; margin: 32px auto; }
+    img { max-width: 100%; height: auto; border-radius: 12px; }
